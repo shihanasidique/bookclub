@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Book Club</title>
+</head>
+<body>
+    <header>
+        <h1>
+            BOOK<span>CLUB</span>
+        </h1>
+        <nav>
+            <a href="#about">ABOUT</a>
+            <a href="#books">BOOKS</a>
+            <a href="#join">JOIN</a>
+        </nav>
+    </header>
+    <main>
+        <section class="about" id="about">
+            <h2>About Us</h2>
+            <p>Welcome to our world of books, where every page opens the door to a new adventure. We are passionate about bringing readers closer to the stories, knowledge, and ideas they love. From timeless classics to modern bestsellers, our collection offers something for every kind of reader.</p>
+            <p>Our goal is to make discovering and enjoying books simple and accessible. Whether you're looking for inspiration, knowledge, or simply a good story to escape into, <strong>explore our collection</strong> and find your next favourite read. Happy reading!</p>
+            <h3>How To Join</h3>
+            <ol>
+                <li>Explore Our Collection <br>
+                    Browse through our wide collection of books and discover stories that match your interests.
+                </li>
+                <li>
+                    Choose Your Book <br>
+                    Find your favourite book, explore its details, and select the one you'd love to read.
+                </li>
+                <li>
+                    Start Reading <br>
+                    Get access to your selected book and enjoy reading anytime, anywhere!
+                </li>
+            </ol>
+        </section>
+        <section class="books" id="books">
+            <h2>Choose Your Next Book</h2>
+            <ul class="book-list">
+                <li>The Blue Boat <img src="images/blue-boat-cover.jpg" alt=""></li>
+                <li>Night Train <img src="images/night-train.jpg" alt=""></li>
+                <li>Small Steps <img src="images/small-steps.jpg" alt=""></li>
+                <li>Hidden River <img src="images/hidden-river.jpg" alt=""></li>
+            </ul>
+            <div>
+                <table >
+                    <caption>Reading Plan</caption>
+                    <thead>
+                        <tr>
+                            <th>Week</th>
+                            <th>Book</th>
+                            <th>Pages</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>The Blue Boat</td>
+                            <td>120</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Night Train</td>
+                            <td>340</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Small Steps</td>
+                            <td>90</td>
+                        </tr>
+                 </tbody>
+                </table>
+            </div>
+        </section>
+        <section id="join">
+            <h2>Join Us Now</h2>
+            <form  action="#" class="join-form"  id="join-form">
+                <label for="name" >Name:</label><br>
+                <input type="text" id="name" name="name" required><br>
+                <label for="Email">Email:</label><br>
+                <input type="text" id="email" name="email" required><br>
+                <label for="genre">Favourite Genre</label><br>
+                <select name="genre" id="genre">
+                    <option value="" selected disabled>Select your genre</option>
+                    <option value="fiction">Fiction</option>
+                    <option value="science">Science</option>
+                    <option value="history">History</option>
+                </select><br>
+                <label for="frequency">How often do you Read?</label><br>
+                <input type="radio" id="weekly" name="frequency" value="weekly">Weekly <br>
+                <input type="radio" id="monthly" name="frequency" value="monthly">Monthly <br>
+                <button type="submit">Join</button>
+            </form>
+        </section>
+    </main>
+    <footer> 
+
+    </footer>
+</body>
+</html>
